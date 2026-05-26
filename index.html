@@ -265,7 +265,7 @@ form button:disabled{opacity:.65;cursor:not-allowed}
   <section class="b2b-stats"><div class="stat"><div class="stat-num">04</div><div class="stat-label">Referencias base</div><div class="stat-desc">Nueces de Brasil, anacardos, macadamias y cacahuetes.</div></div><div class="stat"><div class="stat-num">25<em>kg</em></div><div class="stat-label">Pedido orientativo</div><div class="stat-desc">Formatos a granel, packs y soluciones para canal profesional.</div></div><div class="stat"><div class="stat-num">48<em>h</em></div><div class="stat-label">Respuesta comercial</div><div class="stat-desc">Presupuesto, tarifa y disponibilidad según producto y volumen.</div></div><div class="stat"><div class="stat-num">UE</div><div class="stat-label">Distribución</div><div class="stat-desc">Base en Valencia con vocación de distribución nacional y europea.</div></div></section>
   <section class="b2b-services"><div class="services-grid"><div class="service"><div class="service-num">— servicio i.</div><h3>Catálogo <em>profesional</em></h3><p>Fichas de producto, formatos, origen, información nutricional orientativa y condiciones comerciales según volumen.</p></div><div class="service"><div class="service-num">— servicio ii.</div><h3>Muestras y <em>presupuestos</em></h3><p>Solicitud de muestras, tarifas, propuestas para tiendas gourmet y presupuestos para campañas, cestas o acuerdos recurrentes.</p></div><div class="service"><div class="service-num">— servicio iii.</div><h3>Distribución y <em>marca</em></h3><p>Opciones para retail especializado, HORECA, e-commerce, regalos corporativos y proyectos de marca propia cuando aplique.</p></div></div></section>
   <section class="b2b-form-section"><div class="b2b-form-grid"><div class="b2b-form-intro"><h2>Solicita <em>catálogo</em>, tarifa o muestras</h2><p>Cuéntanos tu canal, zona de distribución, productos de interés y volumen estimado. Nuestro equipo comercial responderá con una propuesta adaptada.</p><div class="b2b-form-contact"><strong>Equipo comercial</strong>comercial@frutos.eu<br>+34 678 371 052<br>Lunes a viernes, 9:00 – 18:00 (CET)</div></div>
-    <form class="form-card" action="https://formspree.io/f/xeedrnyv" method="POST">
+    <form class="form-card" action="https://hook.eu1.make.com/TU_URL_COMPLETA" method="POST" data-make-form
       <input type="hidden" name="formulario" value="Solicitud B2B">
       <input type="hidden" name="_subject" value="Nueva solicitud B2B - Frutos S.L.">
       <input type="hidden" name="_language" value="es">
@@ -335,8 +335,8 @@ document.querySelectorAll('[data-newsletter-close]').forEach(el=>{el.addEventLis
 document.addEventListener('keydown',e=>{if(newsletterModal&&e.key==='Escape'&&newsletterModal.classList.contains('is-visible'))closeNewsletterModal(true)});
 
 /* Envío interno de formularios Formspree sin salir de la web */
-const formspreeForms=document.querySelectorAll('form[action*="formspree.io"]');
-formspreeForms.forEach(form=>{
+const makeForms=document.querySelectorAll('form[data-make-form]');
+makeForms.forEach(form=>{
   form.addEventListener('submit',async event=>{
     event.preventDefault();
 
